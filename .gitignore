@@ -19,3 +19,4 @@ models/
 
 # Streamlit cache
 .streamlit/
+eval/.vectors.npy

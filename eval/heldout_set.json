@@ -1,0 +1,29 @@
+{
+  "document": "apollo-expeditions-to-the-moon.pdf",
+  "note": "Held-out test set. Written after the pipeline design was chosen and never used to tune thresholds, k, or models. Same format as eval_set.json.",
+  "questions": [
+    {"q": "How long was John Glenn's orbital flight?", "must": ["4-hour 22-minute flight"], "ans": ["4-hour 22-minute", "4 hours 22 minutes", "4-hour, 22-minute"]},
+    {"q": "How far short of the projected area did Glenn splash down in the Atlantic?", "must": ["40 miles short"], "ans": ["40 miles"]},
+    {"q": "On which Saturn V launch was the pogo problem recognized?", "must": ["pogo problem", "second Saturn V launch"], "ans": ["second"]},
+    {"q": "What atmosphere mixture did Max Faget propose for launch?", "must": ["60 percent oxygen and 40 percent nitrogen"], "ans": ["60 percent oxygen", "60-40", "60 percent"]},
+    {"q": "How many astronauts were there altogether across the seven groups?", "must": ["a total of 73"], "ans": ["73"]},
+    {"q": "Who was the psychologist and training director for the Mercury astronauts?", "must": ["Dr. Robert Voas"], "ans": ["Voas"]},
+    {"q": "What aircraft was a constant companion to astronauts during their training?", "must": ["twin-engined T-38"], "ans": ["T-38"]},
+    {"q": "What was the name of the Apollo 10 command module?", "must": ["Named Charlie Brown"], "ans": ["Charlie Brown"]},
+    {"q": "Which ship were the Apollo 10 astronauts brought aboard after splashdown?", "must": ["USS Princeton"], "ans": ["Princeton"]},
+    {"q": "Who was the Commander of Apollo 10?", "must": ["Commander Tom Stafford"], "ans": ["Stafford"]},
+    {"q": "How large in diameter is Cone crater?", "must": ["about 1000 feet in diameter"], "ans": ["1000 feet", "1,000 feet"]},
+    {"q": "What did the lunar module's carbon dioxide scrubbers use to remove carbon dioxide?", "must": ["lithium hydride canisters"], "ans": ["lithium hydride"]},
+    {"q": "Which Flight Director is shown at Mission Control during the Apollo 13 carbon dioxide fix?", "must": ["Flight Director Glynn Lunney"], "ans": ["Lunney"]},
+    {"q": "What is the age of the crushed magnesium olivine rock found at Taurus-Littrow?", "must": ["4.6 billion years"], "ans": ["4.6 billion"]},
+    {"q": "On what date did President Kennedy tell Congress the nation should land a man on the Moon?", "must": ["May 25, 1961"], "ans": ["May 25, 1961"]},
+    {"q": "Why was Kennedy Space Center built on Merritt Island?", "must": ["did not provide the area needed for the Apollo program"], "ans": ["area needed", "did not provide", "Air Force"]},
+    {"q": "Which NASA Administrator invited artists to record the space program?", "must": ["James E. Webb"], "ans": ["Webb"]},
+    {"q": "What is the population of Tokyo?", "answerable": false},
+    {"q": "Who invented the telephone?", "answerable": false},
+    {"q": "What year did the Berlin Wall fall?", "answerable": false},
+    {"q": "How many servicing missions did the Hubble Space Telescope receive?", "answerable": false},
+    {"q": "Which rocket launched the Curiosity rover to Mars?", "answerable": false},
+    {"q": "Who painted the Mona Lisa?", "answerable": false}
+  ]
+}
